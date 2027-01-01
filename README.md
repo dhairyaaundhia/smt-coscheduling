@@ -6,7 +6,7 @@ Measures how 10 unknown workloads interfere when they share one physical core th
 
 > Course project for **E0 243 High Performance Computer Architecture, IISc Bengaluru (2026)**.
 > `libjobs.a` and `jobs.h` (the 10 workloads) were provided by the course staff.
-> **My work:** `main.c` (pinned job runner), `hpca_perf.py` (perf measurement backend), `schedule.py` (screening + scheduling) and the analysis in [`docs/report.pdf`](docs/report.pdf).
+> **My work:** `main.c` (pinned job runner), `hpca_perf.py` (perf measurement backend), `schedule.py` (screening + scheduling) and the analysis in [`report.pdf`](report.pdf).
 
 ---
 
