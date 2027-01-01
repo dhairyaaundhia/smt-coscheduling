@@ -1,0 +1,4 @@
+main
+results/
+__pycache__/
+*.o
